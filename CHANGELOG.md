@@ -1,5 +1,8 @@
 # deferrable_gratification changes
 
+## v1.2.0
+- Update to Ruby 3
+
 ## v1.1.0
 - Add `DG.all_successes` to asynchronously perform a set of operations, and
   either succeed when all operations succeed, or fail with the first failure.
