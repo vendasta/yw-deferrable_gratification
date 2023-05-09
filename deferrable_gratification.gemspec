@@ -24,12 +24,9 @@ Features include:
 
   gem.license = 'MIT'
 
-  gem.required_ruby_version = '>= 1.8.7'
-
   gem.add_dependency 'eventmachine', '>= 1.0.3'
 
-  gem.add_development_dependency "bundler", "~> 1.5"
-  gem.add_development_dependency 'rake'
+  gem.add_development_dependency 'rake', '< 11.0.1'
   gem.add_development_dependency 'yard'
   gem.add_development_dependency 'bluecloth'
   gem.add_development_dependency 'rspec', '< 3.0.0'
