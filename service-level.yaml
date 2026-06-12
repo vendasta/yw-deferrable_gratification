@@ -1,0 +1,6 @@
+services:
+  - name: yw-deferrable_gratification
+    owner: honey-badger
+    language: ruby
+    nonServiceType: library
+    description: "Rich declarative API extensions for Ruby Deferrables."
